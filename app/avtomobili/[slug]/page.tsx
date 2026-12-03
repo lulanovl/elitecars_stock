@@ -154,7 +154,6 @@ export default async function CarPage({ params }: PageProps<"/avtomobili/[slug]"
               </figure>
             ) : (
               <div className={`relative overflow-hidden rounded-3xl bg-gradient-to-br ${car.accent} p-6 text-white`}>
-                <div className="grid-bg absolute inset-0 opacity-40" aria-hidden />
                 <div className="relative">
                   <p className="text-xs font-semibold uppercase tracking-[0.14em] text-white/80">{car.brand}</p>
                   <p className="font-display text-3xl font-extrabold">{car.model}</p>

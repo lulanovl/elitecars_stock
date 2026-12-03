@@ -12,14 +12,14 @@ const rows = [
 
 export function StockPanel() {
   return (
-    <div className="relative mx-auto w-full max-w-xl lg:max-w-none">
-      <div className="rounded-[2rem] bg-gradient-to-br from-white/[0.08] to-white/[0.02] p-5 ring-1 ring-white/10 sm:p-7">
+    <div className="mx-auto w-full max-w-xl lg:max-w-none">
+      <div className="rounded-2xl border border-white/10 p-5 sm:p-7">
         <div className="flex items-center justify-between gap-3">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/45">Ваша подборка</p>
             <p className="font-display mt-1 text-lg font-bold text-white">GLE · бюджет до $130 000</p>
           </div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-accent-500/15 px-3 py-1 text-xs font-semibold text-accent-300">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-white/50">
             <Icon.Eye className="size-3.5" />
             Весь рынок КР
           </span>
@@ -29,8 +29,8 @@ export function StockPanel() {
           {rows.map((r) => (
             <li
               key={r.spec}
-              className={`flex items-center gap-4 rounded-2xl p-4 ${
-                r.best ? "bg-white text-navy-900 shadow-lift" : "border border-white/10 bg-white/[0.03] text-white"
+              className={`flex items-center gap-4 rounded-xl p-4 ${
+                r.best ? "bg-white text-navy-900" : "border border-white/10 text-white"
               }`}
             >
               <span
@@ -68,18 +68,6 @@ export function StockPanel() {
               {t}
             </div>
           ))}
-        </div>
-      </div>
-
-      <div className="animate-float pointer-events-none absolute -top-4 -right-2 hidden rounded-2xl bg-white/95 px-4 py-3 text-navy-900 shadow-lift sm:block">
-        <div className="flex items-center gap-2.5">
-          <span className="flex size-8 items-center justify-center rounded-full bg-amber-100 text-accent-600">
-            <Icon.Clock className="size-4" />
-          </span>
-          <div>
-            <p className="text-[11px] text-muted">До ключей</p>
-            <p className="text-sm font-semibold">от 7 дней</p>
-          </div>
         </div>
       </div>
     </div>

@@ -34,11 +34,10 @@ export default function BlogPage() {
         <div className="container-x">
           <Link
             href={`/blog/${first.slug}`}
-            className="group grid overflow-hidden rounded-3xl border border-line bg-white shadow-soft transition hover:shadow-lift lg:grid-cols-2"
+            className="group grid overflow-hidden rounded-2xl border border-line bg-white transition hover:border-navy-900/20 lg:grid-cols-2"
           >
-            <div className="relative min-h-64 bg-navy-900 p-8 text-white">
-              <div className="grid-bg absolute inset-0 opacity-60" aria-hidden />
-              <div className="relative flex h-full flex-col justify-between">
+            <div className="min-h-64 bg-navy-900 p-8 text-white">
+              <div className="flex h-full flex-col justify-between">
                 <span className="inline-flex w-fit rounded-full bg-accent-500 px-3 py-1 text-xs font-semibold text-navy-900">
                   Новое
                 </span>

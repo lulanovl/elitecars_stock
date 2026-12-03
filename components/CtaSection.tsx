@@ -12,9 +12,8 @@ export function CtaSection({
   defaultCar?: string;
 }) {
   return (
-    <section id="zayavka" className="relative overflow-hidden bg-navy-900 py-20 text-white sm:py-28">
-      <div className="grid-bg absolute inset-0 opacity-60" aria-hidden />
-      <div className="container-x relative grid items-center gap-12 lg:grid-cols-2">
+    <section id="zayavka" className="bg-navy-900 py-20 text-white sm:py-28">
+      <div className="container-x grid items-center gap-12 lg:grid-cols-2">
         <div>
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-accent-400">Подбор без обязательств</p>
           <h2 className="font-display text-balance text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[2.75rem]">
@@ -63,7 +62,7 @@ export function CtaSection({
           </div>
         </div>
 
-        <div className="rounded-3xl bg-white p-6 text-navy-900 shadow-lift sm:p-8">
+        <div className="rounded-2xl bg-white p-6 text-navy-900 sm:p-8">
           <h3 className="font-display text-xl font-bold">Оставить заявку</h3>
           <p className="mt-1 text-sm text-muted">Заполните форму — мы перезвоним или напишем в мессенджер.</p>
           <div className="mt-6">

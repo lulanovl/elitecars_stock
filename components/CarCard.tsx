@@ -44,9 +44,7 @@ function CarCardView({ href, brand, model, segment, highlights, priceFrom, image
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
             className="object-cover transition duration-500 group-hover:scale-[1.03]"
           />
-        ) : (
-          <div className="grid-bg absolute inset-0 opacity-40" aria-hidden />
-        )}
+        ) : null}
         <div className="relative flex h-full flex-col justify-between">
           {segment ? (
             <span className="inline-flex w-fit rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-semibold text-navy-900">
@@ -93,7 +91,7 @@ function CarCardView({ href, brand, model, segment, highlights, priceFrom, image
   );
 
   const className =
-    "group flex flex-col overflow-hidden rounded-3xl border border-line bg-white shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-lift";
+    "group flex flex-col overflow-hidden rounded-2xl border border-line bg-white transition hover:border-navy-900/20";
 
   return external ? (
     <a href={href} target="_blank" rel="noopener noreferrer" className={className}>

@@ -37,10 +37,9 @@ export default function ThankYouPage() {
     <>
       <LeadGoal />
 
-      <section className="relative overflow-hidden bg-navy-900 text-white">
-        <div className="grid-bg absolute inset-0 opacity-60" aria-hidden />
-        <div className="container-x relative py-20 text-center sm:py-28">
-          <div className="mx-auto flex size-16 items-center justify-center rounded-full bg-accent-500 text-navy-900 shadow-[0_12px_32px_-8px_rgb(201_162_74/0.8)] sm:size-20">
+      <section className="bg-navy-900 text-white">
+        <div className="container-x py-20 text-center sm:py-28">
+          <div className="mx-auto flex size-16 items-center justify-center rounded-full bg-accent-500 text-navy-900 sm:size-20">
             <Icon.Check className="size-8 sm:size-10" />
           </div>
           <p className="mt-8 text-xs font-semibold uppercase tracking-[0.18em] text-accent-400">Заявка отправлена</p>

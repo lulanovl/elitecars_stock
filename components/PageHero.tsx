@@ -12,9 +12,8 @@ type Props = {
 /** Dark header block used on all inner pages. */
 export function PageHero({ eyebrow, title, description, crumbs, children }: Props) {
   return (
-    <section className="relative overflow-hidden bg-navy-900 text-white">
-      <div className="grid-bg absolute inset-0 opacity-60" aria-hidden />
-      <div className="container-x relative pt-8 pb-14 sm:pt-10 sm:pb-20">
+    <section className="bg-navy-900 text-white">
+      <div className="container-x pt-8 pb-14 sm:pt-10 sm:pb-20">
         <Breadcrumbs items={crumbs} tone="dark" />
         <div className="mt-8 max-w-3xl">
           {eyebrow && (

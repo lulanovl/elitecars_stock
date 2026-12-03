@@ -29,8 +29,8 @@ export function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-50 text-white transition-colors duration-300 ${
-        scrolled || open ? "border-b border-white/10 bg-black backdrop-blur-xl" : "bg-black"
+      className={`sticky top-0 z-50 bg-black text-white transition-colors duration-300 ${
+        scrolled || open ? "border-b border-white/10" : ""
       }`}
     >
       <div className="container-x flex h-16 items-center justify-between gap-6 lg:h-[72px]">
@@ -43,7 +43,7 @@ export function Header() {
             const active = pathname === item.href || pathname.startsWith(item.href + "/");
             const highlight = item.highlight;
             const tone = highlight
-              ? "bg-accent-500 text-navy-900 font-semibold shadow-[0_8px_24px_-8px_rgb(201_162_74/0.6)] hover:bg-accent-400"
+              ? "bg-accent-500 text-navy-900 font-semibold hover:bg-accent-400"
               : active
                 ? "bg-white/10 text-white"
                 : "text-white/70 hover:bg-white/10 hover:text-white";
